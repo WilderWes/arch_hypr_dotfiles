@@ -1,0 +1,23 @@
+# https://ghostty.org/docs/config/reference
+
+theme = TokyoNight
+
+font-family = CommitMono
+font-size = 12
+copy-on-select = clipboard
+
+window-decoration = server
+confirm-close-surface = false
+
+window-inherit-working-directory = false
+working-directory = home
+
+bell-features = no-audio
+
+shell-integration-features = ssh-terminfo,ssh-env
+
+gtk-custom-css = tabs.css
+
+mouse-scroll-multiplier = precision:0.1,discrete:3
+
+keybind = ctrl+enter=unbind
