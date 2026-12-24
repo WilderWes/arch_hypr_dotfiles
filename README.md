@@ -146,6 +146,7 @@ Arch (`core`, `extra`, `multilib`) plus the [CachyOS repos](https://wiki.cachyos
 - [thunar thunar-archive-plugin gvfs](https://wiki.archlinux.org/title/Thunar) -- GUI file manager with trash, auto-mount, extract/compress
   - [file-roller](https://gitlab.gnome.org/GNOME/file-roller) -- archive manager, does the extract/compress for `thunar-archive-plugin`
 - [sioyek-git](https://github.com/ahrm/sioyek) (AUR) -- pdf viewer
+  - [yad](https://github.com/v1cont/yad) -- allows printing from `sioyek-git`
 - [libreoffice-fresh](https://wiki.archlinux.org/title/LibreOffice) -- see fonts, hunspell, etc on wiki
 - [anki](https://apps.ankiweb.net/) -- flashcards
 - [dropbox](https://wiki.archlinux.org/title/Dropbox) (AUR) -- cloud file sync
