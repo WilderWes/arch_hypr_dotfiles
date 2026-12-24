@@ -61,6 +61,8 @@ Arch (`core`, `extra`, `multilib`) plus the [CachyOS repos](https://wiki.cachyos
   - `/etc/nsswitch.conf`: `hosts: mymachines mdns_minimal [NOTFOUND=return] resolve [!UNAVAIL=return] files myhostname dns`
   - `/etc/systemd/resolved.conf`: `MulticastDNS=resolve`, see [wiki](https://wiki.archlinux.org/title/Systemd-resolved#mDNS)
   - firewall: `sudo ufw allow from 192.168.0.0/24` (whole LAN; use your own subnet, see `ip route`)
+- [tailscale](https://tailscale.com/) -- mesh vpn (`sudo systemctl enable --now tailscaled`)
+  - [taildrop](https://tailscale.com/docs/features/taildrop) -- airdrop alternative between iphone and computer (`tailscale file get ~/Downloads`)
 
 ## Hyprland
 
@@ -147,7 +149,6 @@ Arch (`core`, `extra`, `multilib`) plus the [CachyOS repos](https://wiki.cachyos
 - [libreoffice-fresh](https://wiki.archlinux.org/title/LibreOffice) -- see fonts, hunspell, etc on wiki
 - [anki](https://apps.ankiweb.net/) -- flashcards
 - [dropbox](https://wiki.archlinux.org/title/Dropbox) (AUR) -- cloud file sync
-- [localsend-bin](https://localsend.org/) (AUR) -- cross-platform file sharing, see [ufw profile](https://github.com/localsend/localsend/issues/1230)
 
 ### Browsers
 
