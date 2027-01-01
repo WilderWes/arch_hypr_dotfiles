@@ -169,7 +169,10 @@ Arch (`core`, `extra`, `multilib`) plus the [CachyOS repos](https://wiki.cachyos
 
 ### Music
 
-- [bitwig-studio](https://www.bitwig.com/) (AUR) -- DAW
+- [reaper](https://www.reaper.fm/) -- DAW
+  - 2x UI scaling -- set `ui_scale=2` under `[.swell]` in `~/.config/REAPER/reaper.ini`, see [blog post](https://jbargu.github.io/en/post/reaper-linux-increase-menu-font/)
+  - [reapack](https://reapack.com/) -- package manager for reaper extensions
+  - [ReaBeat](https://github.com/b451c/ReaBeat) -- automatic bpm detection and grid alignment (installed via `reapack`)
 - [transcribe](https://www.seventhstring.com/) (AUR) -- slow down audio, loop sections, transcribe by ear
 - [pipewire](https://wiki.archlinux.org/title/PipeWire) -- audio server, `pipewire-alsa pipewire-pulse pipewire-jack pavucontrol`
 - [realtime-privileges](https://wiki.archlinux.org/title/Realtime_process_management) -- low latency audio (`sudo usermod -aG realtime $USER`)
