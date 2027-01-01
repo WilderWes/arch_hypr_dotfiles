@@ -2,7 +2,7 @@
 
 theme = TokyoNight
 
-font-family = CommitMono
+font-family = JetBrains Mono NL
 font-size = 12
 copy-on-select = clipboard
 

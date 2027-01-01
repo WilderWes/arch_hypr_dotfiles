@@ -92,14 +92,14 @@ Arch (`core`, `extra`, `multilib`) plus the [CachyOS repos](https://wiki.cachyos
   - `gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'`
   - `gsettings set org.gnome.desktop.interface gtk-theme 'adw-gtk3-dark'`
   - `environment` goes in `/etc/environment` -- qt theme, and fixes blank java windows, see [wiki](https://wiki.archlinux.org/title/Sway#Java_applications)
-- [fonts](https://wiki.archlinux.org/title/Fonts) -- `noto-fonts noto-fonts-cjk noto-fonts-emoji`, `otf-commit-mono` (AUR)
-- [fontconfig](https://wiki.archlinux.org/title/Font_configuration) -- font rendering, and `monospace` aliased to CommitMono
+- [fonts](https://wiki.archlinux.org/title/Fonts) -- `noto-fonts noto-fonts-cjk noto-fonts-emoji`, `ttf-jetbrains-mono`
+- [fontconfig](https://wiki.archlinux.org/title/Font_configuration) -- font rendering, and `monospace` aliased to JetBrains Mono NL
 
 ## Terminal & Coding
 
 ### Terminal
 
-- [ghostty](https://ghostty.org/) -- CommitMono and Tokyo Night theme; Nerd Font icons are built in, so no patched font needed
+- [ghostty](https://ghostty.org/) -- JetBrains Mono NL and Tokyo Night theme; Nerd Font icons are built in, so no patched font needed
 - [fish](https://fishshell.com/) -- shell
 - [starship](https://starship.rs/) -- terminal prompt
 - [fastfetch](https://github.com/fastfetch-cli/fastfetch) -- fetch system info on shell start

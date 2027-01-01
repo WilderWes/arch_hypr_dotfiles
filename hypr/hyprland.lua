@@ -14,7 +14,7 @@ local mod = "SUPER"
 -- Your preferred terminal emulator
 local term = "ghostty"
 -- Your preferred application launcher
-local rofi = "rofi -theme Arc-Dark -font 'CommitMono 12'"
+local rofi = "rofi -theme Arc-Dark -font 'JetBrains Mono NL 12'"
 local menu = rofi .. " -modi drun,run -show drun"
 
 ------------------
